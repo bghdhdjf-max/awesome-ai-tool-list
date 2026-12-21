@@ -70,6 +70,11 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
   - **Pricing**: Free, Credits system
   - **Contact**: https://x.com/alttextlab
 
+- [Nano Banana 3](https://nanobanana-3.io) - Browser-based AI image generator and photo editor powered by Google's Nano Banana 3 model, with precise object editing, real layers, sharp text rendering, and up to 8K export.
+  - **Tags**: `Free` `AI` `Image Generator` `Photo Editor` `Graphic Design` `8K`
+  - **Pricing**: Free credits, Credits system, Premium
+  - **Contact**: support@nanobanana-3.io
+
 ## Audio & Speech
 
 - [ElevenLabs](https://elevenlabs.io) - Advanced AI voice synthesis and cloning.
